@@ -1,33 +1,29 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "regime": "혼조 — 선별 접근 (벤치마크가 MA50·MA200 사이)",
   "regime_tone": "mixed",
   "oscillator": {
     "level": "중립",
     "stance": "우호",
-    "label": "중립 · 위험선호 강화 → 추세 순응 (F&G 0.44, MACD -0.027 0선아래, hist +0.025 ↑)"
+    "label": "중립 · 위험선호 강화 → 추세 순응 (F&G 0.44, MACD -0.017 0선아래, hist +0.027 ↑)"
   },
-  "sector_leaders": "바이오(72) · Health Care(69) · Consumer Staples(66) · Consumer Discretionary(62)",
+  "sector_leaders": "바이오(72) · Health Care(67) · Consumer Staples(65) · Consumer Discretionary(61)",
   "peakout": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "n": 40,
     "stale_n": 0,
-    "leader_breadth": 13.4,
-    "above_ma20": 68.0,
-    "above_ma60": 8.0,
-    "above_ma200": 8.0,
-    "slope_5d": 11.2,
-    "slope_10d": 2.2,
-    "falling_days_10d": 6,
-    "breadth_from_20d_high": -3.2,
+    "leader_breadth": 18.5,
+    "above_ma20": 85.0,
+    "above_ma60": 10.0,
+    "above_ma200": 12.0,
+    "slope_5d": 16.8,
+    "slope_10d": 10.7,
+    "falling_days_10d": 5,
+    "breadth_from_20d_high": 0.0,
     "bearish_divergence": false,
     "strong_divergence": false,
     "risk_level": "투매 후 반등",
     "series": [
-      {
-        "i": 736.04,
-        "b": 93.2
-      },
       {
         "i": 739.24,
         "b": 93.7
@@ -501,8 +497,12 @@
         "b": 9.7
       },
       {
-        "i": 396.05,
-        "b": 13.4
+        "i": 354.89,
+        "b": 13.6
+      },
+      {
+        "i": 415.23,
+        "b": 18.5
       }
     ]
   },
@@ -524,19 +524,19 @@
       "sector": ""
     },
     {
-      "code": "CRL",
-      "name": "Charles River Laboratories",
-      "sector": "Health Care"
-    },
-    {
       "code": "PANW",
       "name": "Palo Alto Networks",
       "sector": "Information Technology"
     },
     {
-      "code": "REGN",
-      "name": "Regeneron Pharmaceuticals",
+      "code": "BIIB",
+      "name": "Biogen",
       "sector": "Health Care"
+    },
+    {
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Information Technology"
     }
   ],
   "semis_leading": false
