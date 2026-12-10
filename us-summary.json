@@ -1,33 +1,29 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "regime": "경계 — 눌림 매수 억제·관망/현금 (벤치마크 MA50·MA200 아래)",
   "regime_tone": "risk_off",
   "oscillator": {
     "level": "공포",
     "stance": "중립",
-    "label": "공포 · 탐욕권 둔화 → 과열 경계 (F&G 0.34, MACD -0.017 0선아래, hist +0.011 ↓)"
+    "label": "공포 · 탐욕권 둔화 → 과열 경계 (F&G 0.19, MACD -0.028 0선아래, hist +0.000 ↓)"
   },
-  "sector_leaders": "Health Care(71) · 바이오(70) · Consumer Staples(68) · 클라우드(62)",
+  "sector_leaders": "Health Care(72) · 바이오(70) · Consumer Staples(70) · Energy(64)",
   "peakout": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "n": 40,
     "stale_n": 0,
-    "leader_breadth": 15.9,
-    "above_ma20": 52.0,
-    "above_ma60": 5.0,
-    "above_ma200": 8.0,
-    "slope_5d": 2.7,
-    "slope_10d": 13.7,
+    "leader_breadth": 12.4,
+    "above_ma20": 30.0,
+    "above_ma60": 0.0,
+    "above_ma200": 5.0,
+    "slope_5d": -5.9,
+    "slope_10d": 10.7,
     "falling_days_10d": 4,
-    "breadth_from_20d_high": -4.0,
+    "breadth_from_20d_high": -7.6,
     "bearish_divergence": false,
     "strong_divergence": false,
-    "risk_level": "투매 후 반등",
+    "risk_level": "투매 진행",
     "series": [
-      {
-        "i": 728.8,
-        "b": 92.0
-      },
       {
         "i": 676.58,
         "b": 89.5
@@ -503,14 +499,18 @@
       {
         "i": 377.14,
         "b": 15.9
+      },
+      {
+        "i": 361.34,
+        "b": 12.4
       }
     ]
   },
   "exposure": {
-    "max_pct": 60,
+    "max_pct": 40,
     "margin_ok": false,
-    "note": "선별 접근 — 신용 자제",
-    "risk_level": "투매 후 반등"
+    "note": "주도주 폭 붕괴 — 현금 비중 확대·신용 금지",
+    "risk_level": "투매 진행"
   },
   "rs_top5": [
     {
@@ -534,9 +534,9 @@
       "sector": "Health Care"
     },
     {
-      "code": "CHTR",
-      "name": "Charter Communications",
-      "sector": "Communication Services"
+      "code": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "sector": "Health Care"
     }
   ],
   "semis_leading": false
