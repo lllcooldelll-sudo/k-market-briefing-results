@@ -1,33 +1,29 @@
 {
-  "as_of": "2026-12-23",
-  "regime": "경계 — 눌림 매수 억제·관망/현금 (벤치마크 MA50·MA200 아래)",
-  "regime_tone": "risk_off",
+  "as_of": "2026-12-24",
+  "regime": "우호 — 눌림 매수 유효 구간 (벤치마크 MA50·MA200 위)",
+  "regime_tone": "risk_on",
   "oscillator": {
     "level": "중립",
     "stance": "우호",
-    "label": "중립 · 위험선호 강화 → 추세 순응 (F&G 0.47, MACD +0.003 0선위, hist +0.026 ↑)"
+    "label": "중립 · 위험선호 강화 → 추세 순응 (F&G 0.50, MACD +0.021 0선위, hist +0.031 ↑)"
   },
-  "sector_leaders": "클라우드(68) · Communication Services(64·과열) · Health Care(62) · 바이오(61)",
+  "sector_leaders": "클라우드(68) · Communication Services(64·과열) · Health Care(62) · 소프트웨어(60)",
   "peakout": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "n": 40,
     "stale_n": 0,
-    "leader_breadth": 29.7,
-    "above_ma20": 57.0,
+    "leader_breadth": 25.0,
+    "above_ma20": 48.0,
     "above_ma60": 12.0,
     "above_ma200": 10.0,
-    "slope_5d": 18.5,
-    "slope_10d": 13.8,
+    "slope_5d": 9.0,
+    "slope_10d": 12.6,
     "falling_days_10d": 3,
-    "breadth_from_20d_high": 0.0,
+    "breadth_from_20d_high": -3.1,
     "bearish_divergence": false,
     "strong_divergence": false,
     "risk_level": "투매 후 반등",
     "series": [
-      {
-        "i": 595.32,
-        "b": 73.2
-      },
       {
         "i": 602.47,
         "b": 73.1
@@ -497,12 +493,16 @@
         "b": 25.1
       },
       {
-        "i": 375.67,
-        "b": 29.2
+        "i": 360.9,
+        "b": 27.6
       },
       {
         "i": 363.66,
-        "b": 29.7
+        "b": 28.1
+      },
+      {
+        "i": 362.03,
+        "b": 25.0
       }
     ]
   },
