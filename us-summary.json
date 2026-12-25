@@ -9,25 +9,21 @@
   },
   "sector_leaders": "클라우드(68) · Communication Services(64·과열) · Health Care(62) · 소프트웨어(60)",
   "peakout": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "n": 40,
-    "stale_n": 0,
-    "leader_breadth": 25.0,
+    "stale_n": 33,
+    "leader_breadth": 22.1,
     "above_ma20": 48.0,
-    "above_ma60": 12.0,
+    "above_ma60": 15.0,
     "above_ma200": 10.0,
-    "slope_5d": 9.0,
-    "slope_10d": 12.6,
+    "slope_5d": 1.3,
+    "slope_10d": 11.0,
     "falling_days_10d": 3,
-    "breadth_from_20d_high": -3.1,
+    "breadth_from_20d_high": -6.0,
     "bearish_divergence": false,
     "strong_divergence": false,
     "risk_level": "투매 후 반등",
     "series": [
-      {
-        "i": 602.47,
-        "b": 73.1
-      },
       {
         "i": 554.64,
         "b": 70.9
@@ -503,6 +499,10 @@
       {
         "i": 362.03,
         "b": 25.0
+      },
+      {
+        "i": 361.43,
+        "b": 22.1
       }
     ]
   },
