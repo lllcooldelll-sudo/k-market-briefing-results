@@ -4,307 +4,247 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#0b1a2c;font-family:Arial,'Noto Sans KR',sans-serif}header{padding:56px max(24px,calc((100% - 1400px)/2));background:#071527;color:white}header p{color:#b8c7d8;line-height:1.7}main{max-width:1400px;margin:28px auto;padding:0 18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}section{background:#e9eef4;border-radius:20px;padding:18px}section h2{padding:0 8px}.card{background:white;border-radius:14px;padding:18px;margin:10px 0}.card-head,.card-head>div{display:flex;align-items:center;gap:10px}.card-head{justify-content:space-between}h3{margin:0}small{color:#7c8998}.badge{padding:7px 10px;border-radius:99px;font-size:11px;font-weight:700}.positive{background:#d8f5eb;color:#087866}.risk{background:#fae4e6;color:#a84449}.watch,.mixed{background:#f4efd9;color:#76672d}.neutral{background:#e6eef8;color:#315b87}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:16px 0;background:#e3e8ee;border:1px solid #e3e8ee;border-radius:10px;overflow:hidden}.metrics div{display:grid;padding:10px;background:#f8fafc}.metrics span{font-size:10px;color:#738095}.metrics strong{margin-top:5px}.card p{font-size:12px;line-height:1.7;color:#59677a}footer{max-width:1400px;margin:0 auto;padding:10px 24px 40px;color:#69768a;font-size:11px}@media(max-width:900px){.grid{grid-template-columns:1fr}}@media(max-width:540px){.metrics{grid-template-columns:1fr 1fr}}
 </style></head><body>
-<header><h1>코스피·코스닥 눌림목 레이더</h1><p>기준일 2026-12-28 · 상대강도 → 눌림 → 소르티노 하방 효율 → RSI·가격 반등 확인</p><p style="margin:6px 0 0;color:#b8c7d8"><b>코스피:</b> 경계 — 눌림 매수 억제·관망 (지수 MA50·MA200 아래)</p><p style="margin:2px 0 0;color:#8fb8d8">🧭 코스피 피어앤그리드: 중립 · 탐욕권 둔화 → 과열 경계 (F&amp;G 0.53, MACD +0.016 0선위, hist +0.003 ↓)</p><p style="margin:6px 0 0;color:#b8c7d8"><b>코스닥:</b> 혼조 — 선별 접근 (지수가 MA50·MA200 사이)</p><p style="margin:2px 0 0;color:#8fb8d8">🧭 코스닥 피어앤그리드: 탐욕 · 위험선호 강화 → 추세 순응 (F&amp;G 0.61, MACD +0.025 0선위, hist +0.003 ↑)</p><p style="margin-top:10px"><a href="candidates-kr.html" style="color:#9fd0ff;font-weight:700">🎯 매매 후보(승자 필터) →</a> &nbsp;·&nbsp; <a href="validation-kr.html" style="color:#9fd0ff;font-weight:600">📊 검증 성적표 →</a></p></header>
-<main><section style='margin:16px 0;background:#fae4e6;border-radius:14px;padding:14px 16px'><div style='font-size:15px;color:#0b1a2c'>🛡️ <b>주도주(AI·반도체) 상태: 투매 후 반등</b> → 🎯 제안 투자비중 <b>60%</b> · 신용 자제</div><div style='margin-top:4px;color:#a84449;font-weight:600'>선별 접근 — 신용 자제</div><div style='margin-top:6px;font-size:12px;color:#59677a'>주도주폭 22 · 기울기 +1 · MA20위 48% · MA60위 15% · MA200위 10%</div><svg viewBox="0 0 620 150" width="100%" style="max-width:620px;display:block;margin-top:10px" xmlns="http://www.w3.org/2000/svg"><line x1="8" y1="48.2" x2="612" y2="48.2" stroke="#e3e8ee" stroke-width="1"/><line x1="8" y1="75.0" x2="612" y2="75.0" stroke="#e3e8ee" stroke-width="1"/><line x1="8" y1="101.8" x2="612" y2="101.8" stroke="#e3e8ee" stroke-width="1"/><polyline points="8.0,47.0 13.1,47.9 18.2,48.9 23.2,54.9 28.3,62.8 33.4,68.8 38.5,71.4 43.5,73.4 48.6,71.5 53.7,71.4 58.8,72.1 63.8,78.8 68.9,87.2 74.0,94.0 79.1,96.3 84.1,97.6 89.2,91.6 94.3,86.4 99.4,82.9 104.4,79.6 109.5,77.1 114.6,78.6 119.7,76.1 124.7,72.7 129.8,70.2 134.9,65.8 140.0,67.2 145.0,72.6 150.1,78.3 155.2,84.4 160.3,92.2 165.3,93.6 170.4,93.2 175.5,91.8 180.6,91.5 185.6,90.3 190.7,92.3 195.8,93.1 200.9,96.7 205.9,97.0 211.0,96.7 216.1,92.3 221.2,87.9 226.3,84.5 231.3,82.5 236.4,85.2 241.5,89.3 246.6,93.8 251.6,94.0 256.7,91.8 261.8,83.2 266.9,74.7 271.9,66.2 277.0,58.2 282.1,52.8 287.2,49.8 292.2,46.5 297.3,43.5 302.4,40.4 307.5,38.3 312.5,34.3 317.6,32.4 322.7,31.5 327.8,33.5 332.8,35.3 337.9,41.1 343.0,49.8 348.1,60.0 353.1,71.9 358.2,85.2 363.3,94.6 368.4,100.2 373.4,100.3 378.5,103.4 383.6,105.4 388.7,107.8 393.7,107.6 398.8,108.9 403.9,104.5 409.0,105.4 414.1,107.2 419.1,111.3 424.2,117.2 429.3,125.5 434.4,128.2 439.4,128.9 444.5,129.5 449.6,127.3 454.7,122.3 459.7,119.8 464.8,121.2 469.9,123.1 475.0,127.0 480.0,131.5 485.1,135.3 490.2,136.2 495.3,137.4 500.3,139.1 505.4,139.7 510.5,138.1 515.6,135.6 520.6,129.4 525.7,124.3 530.8,117.6 535.9,115.3 540.9,116.3 546.0,119.5 551.1,120.7 556.2,125.4 561.2,127.0 566.3,126.5 571.4,127.3 576.5,127.0 581.5,120.6 586.6,114.1 591.7,108.4 596.8,105.0 601.8,104.3 606.9,108.5 612.0,112.4" fill="none" stroke="#e08a00" stroke-width="2.4"/><polyline points="8.0,24.4 13.1,16.8 18.2,25.1 23.2,45.9 28.3,50.3 33.4,49.1 38.5,29.3 43.5,28.0 48.6,25.3 53.7,43.7 58.8,53.4 63.8,76.3 68.9,88.8 74.0,66.2 79.1,59.0 84.1,55.8 89.2,40.9 94.3,44.3 99.4,51.8 104.4,53.0 109.5,55.7 114.6,53.5 119.7,42.0 124.7,31.3 129.8,23.4 134.9,14.6 140.0,32.8 145.0,43.1 150.1,37.5 155.2,38.5 160.3,48.0 165.3,44.0 170.4,39.7 175.5,37.6 180.6,42.9 185.6,39.6 190.7,44.6 195.8,44.6 200.9,45.2 205.9,31.6 211.0,28.9 216.1,25.0 221.2,22.4 226.3,30.3 231.3,31.8 236.4,46.9 241.5,48.6 246.6,44.0 251.6,37.6 256.7,24.6 261.8,18.7 266.9,11.3 271.9,14.6 277.0,17.7 282.1,14.3 287.2,20.5 292.2,16.5 297.3,16.3 302.4,8.0 307.5,9.4 312.5,8.1 317.6,9.0 322.7,10.7 327.8,21.5 332.8,20.7 337.9,31.3 343.0,36.7 348.1,48.6 353.1,57.9 358.2,67.3 363.3,62.5 368.4,64.1 373.4,59.0 378.5,76.4 383.6,76.5 388.7,72.3 393.7,62.3 398.8,51.4 403.9,55.0 409.0,75.3 414.1,86.6 419.1,84.0 424.2,93.8 429.3,124.6 434.4,122.0 439.4,112.1 444.5,111.6 449.6,97.3 454.7,101.0 459.7,107.6 464.8,120.5 469.9,121.5 475.0,120.5 480.0,122.4 485.1,142.0 490.2,125.7 495.3,134.1 500.3,140.8 505.4,139.9 510.5,129.0 515.6,120.0 520.6,112.9 525.7,115.4 530.8,106.9 535.9,115.7 540.9,124.4 546.0,124.0 551.1,120.0 556.2,127.1 561.2,127.1 566.3,127.2 571.4,129.5 576.5,118.5 581.5,105.7 586.6,107.7 591.7,107.9 596.8,116.5 601.8,115.2 606.9,116.0 612.0,116.2" fill="none" stroke="#111827" stroke-width="1.8"/></svg><div style="font-size:11px;color:#69768a;margin-top:2px">— 검정: AI테크 동일가중 지수 · — 주황: 주도주 브레스(0~100) · 지수는 버티는데 주황이 꺾이면 <b>피크아웃</b></div></section><section style='margin:16px 0;background:#eef3f9;border:1px solid #dbe4ee;border-radius:14px;padding:14px 16px'><div style='font-size:14px;color:#0b1a2c'>📊 <b>성적표</b> — 어제(2026-12-24) 32콜 → 익일 평균 <b>-0.7%</b> · 승률 <b>31%</b> | 누적 승률 50% (n=928, 평균 +0.2%)</div><div style='margin-top:6px;font-size:13px;color:#59677a'>🔀 ↑승격 롯데웰푸드, 롯데에너지머티리얼즈, SK바이오팜, 한미약품 · ↓이탈 15 · ＋신규 15</div></section><section style='margin:18px 0'><h2 style='padding:0 4px'>🔥 코스피 섹터 로테이션</h2><div style='display:flex;flex-wrap:wrap;gap:8px'><div style="flex:1 1 120px;min-width:120px;background:hsl(103, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>운송</span><b style='font-size:20px'>82</b><small style='opacity:.85'>mom +0.04</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(97, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>자동차</span><b style='font-size:20px'>78</b><small style='opacity:.85'>mom +0.00</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(89, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>철강</span><b style='font-size:20px'>71</b><small style='opacity:.85'>mom -0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(86, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>바이오</span><b style='font-size:20px'>69</b><small style='opacity:.85'>mom -0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(84, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>미디어</span><b style='font-size:20px'>67</b><small style='opacity:.85'>mom +0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(83, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>화장품</span><b style='font-size:20px'>66</b><small style='opacity:.85'>mom -0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(79, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>은행</span><b style='font-size:20px'>63</b><small style='opacity:.85'>mom -0.04</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(72, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>증권</span><b style='font-size:20px'>57</b><small style='opacity:.85'>mom -0.03</small></div></div><p style='font-size:11px;color:#69768a;margin:8px 4px 0'>숫자=정규화 상대강도(RS, 높을수록 주도) · 🔥=과열(247일 97분위 초과)</p></section><div class="grid"><section><h2>코스피 관찰</h2><p style='font-size:12px;color:#7c8998;padding:0 8px'>조건 혼합·추세 훼손 3종목 제외</p>
+<header><h1>코스피·코스닥 눌림목 레이더</h1><p>기준일 2026-12-29 · 상대강도 → 눌림 → 소르티노 하방 효율 → RSI·가격 반등 확인</p><p style="margin:6px 0 0;color:#b8c7d8"><b>코스피:</b> 경계 — 눌림 매수 억제·관망 (지수 MA50·MA200 아래)</p><p style="margin:2px 0 0;color:#8fb8d8">🧭 코스피 피어앤그리드: 중립 · 위험선호 강화 → 추세 순응 (F&amp;G 0.57, MACD +0.019 0선위, hist +0.005 ↑)</p><p style="margin:6px 0 0;color:#b8c7d8"><b>코스닥:</b> 혼조 — 선별 접근 (지수가 MA50·MA200 사이)</p><p style="margin:2px 0 0;color:#8fb8d8">🧭 코스닥 피어앤그리드: 탐욕 · 위험선호 강화 → 추세 순응 (F&amp;G 0.65, MACD +0.029 0선위, hist +0.006 ↑)</p><p style="margin-top:10px"><a href="candidates-kr.html" style="color:#9fd0ff;font-weight:700">🎯 매매 후보(승자 필터) →</a> &nbsp;·&nbsp; <a href="validation-kr.html" style="color:#9fd0ff;font-weight:600">📊 검증 성적표 →</a></p></header>
+<main><section style='margin:16px 0;background:#fae4e6;border-radius:14px;padding:14px 16px'><div style='font-size:15px;color:#0b1a2c'>🛡️ <b>주도주(AI·반도체) 상태: 투매 진행</b> → 🎯 제안 투자비중 <b>40%</b> · 신용 자제</div><div style='margin-top:4px;color:#a84449;font-weight:600'>주도주 폭 붕괴 — 현금 비중 확대·신용 금지</div><div style='margin-top:6px;font-size:12px;color:#59677a'>주도주폭 19 · 기울기 -6 · MA20위 50% · MA60위 15% · MA200위 10%</div><svg viewBox="0 0 620 150" width="100%" style="max-width:620px;display:block;margin-top:10px" xmlns="http://www.w3.org/2000/svg"><line x1="8" y1="48.2" x2="612" y2="48.2" stroke="#e3e8ee" stroke-width="1"/><line x1="8" y1="75.0" x2="612" y2="75.0" stroke="#e3e8ee" stroke-width="1"/><line x1="8" y1="101.8" x2="612" y2="101.8" stroke="#e3e8ee" stroke-width="1"/><polyline points="8.0,47.9 13.1,48.9 18.2,54.9 23.2,62.8 28.3,68.8 33.4,71.4 38.5,73.4 43.5,71.5 48.6,71.4 53.7,72.1 58.8,78.8 63.8,87.2 68.9,94.0 74.0,96.3 79.1,97.6 84.1,91.6 89.2,86.4 94.3,82.9 99.4,79.6 104.4,77.1 109.5,78.6 114.6,76.1 119.7,72.7 124.7,70.2 129.8,65.8 134.9,67.2 140.0,72.6 145.0,78.3 150.1,84.4 155.2,92.2 160.3,93.6 165.3,93.2 170.4,91.8 175.5,91.5 180.6,90.3 185.6,92.3 190.7,93.1 195.8,96.7 200.9,97.0 205.9,96.7 211.0,92.3 216.1,87.9 221.2,84.5 226.3,82.5 231.3,85.2 236.4,89.3 241.5,93.8 246.6,94.0 251.6,91.8 256.7,83.2 261.8,74.7 266.9,66.2 271.9,58.2 277.0,52.8 282.1,49.8 287.2,46.5 292.2,43.5 297.3,40.4 302.4,38.3 307.5,34.3 312.5,32.4 317.6,31.5 322.7,33.5 327.8,35.3 332.8,41.1 337.9,49.8 343.0,60.0 348.1,71.9 353.1,85.2 358.2,94.6 363.3,100.2 368.4,100.3 373.4,103.4 378.5,105.4 383.6,107.8 388.7,107.6 393.7,108.9 398.8,104.5 403.9,105.4 409.0,107.2 414.1,111.3 419.1,117.2 424.2,125.5 429.3,128.2 434.4,128.9 439.4,129.5 444.5,127.3 449.6,122.3 454.7,119.8 459.7,121.2 464.8,123.1 469.9,127.0 475.0,131.5 480.0,135.3 485.1,136.2 490.2,137.4 495.3,139.1 500.3,139.7 505.4,138.1 510.5,135.6 515.6,129.4 520.6,124.3 525.7,117.6 530.8,115.3 535.9,116.3 540.9,119.5 546.0,120.7 551.1,125.4 556.2,127.0 561.2,126.5 566.3,127.3 571.4,127.0 576.5,120.6 581.5,114.1 586.6,108.4 591.7,105.0 596.8,104.3 601.8,108.5 606.9,112.4 612.0,116.1" fill="none" stroke="#e08a00" stroke-width="2.4"/><polyline points="8.0,16.9 13.1,25.3 18.2,46.0 23.2,50.4 28.3,49.2 33.4,29.4 38.5,28.0 43.5,25.4 48.6,43.8 53.7,53.5 58.8,76.3 63.8,88.8 68.9,66.1 74.0,59.0 79.1,55.8 84.1,40.9 89.2,44.3 94.3,51.8 99.4,52.9 104.4,55.6 109.5,53.5 114.6,41.8 119.7,31.2 124.7,23.4 129.8,14.6 134.9,32.8 140.0,43.1 145.0,37.5 150.1,38.4 155.2,48.0 160.3,44.0 165.3,39.6 170.4,37.5 175.5,42.9 180.6,39.5 185.6,44.6 190.7,44.6 195.8,45.2 200.9,31.6 205.9,28.9 211.0,24.9 216.1,22.3 221.2,30.2 226.3,31.7 231.3,46.9 236.4,48.5 241.5,44.0 246.6,37.6 251.6,24.6 256.7,18.7 261.8,11.3 266.9,14.6 271.9,17.7 277.0,14.3 282.1,20.6 287.2,16.5 292.2,16.3 297.3,8.0 302.4,9.4 307.5,8.2 312.5,9.0 317.6,10.7 322.7,21.5 327.8,20.7 332.8,31.4 337.9,36.6 343.0,48.7 348.1,57.9 353.1,67.3 358.2,62.5 363.3,64.1 368.4,58.9 373.4,76.3 378.5,76.5 383.6,72.2 388.7,62.3 393.7,51.3 398.8,55.0 403.9,75.3 409.0,86.6 414.1,84.0 419.1,93.8 424.2,124.6 429.3,122.0 434.4,112.0 439.4,111.6 444.5,97.3 449.6,100.9 454.7,107.6 459.7,120.5 464.8,121.4 469.9,120.5 475.0,122.4 480.0,142.0 485.1,125.7 490.2,134.1 495.3,140.7 500.3,139.8 505.4,129.0 510.5,119.9 515.6,112.8 520.6,115.4 525.7,106.9 530.8,115.7 535.9,124.4 540.9,124.0 546.0,120.0 551.1,127.1 556.2,127.0 561.2,127.2 566.3,129.4 571.4,118.4 576.5,105.6 581.5,107.6 586.6,107.8 591.7,116.4 596.8,115.1 601.8,115.9 606.9,116.1 612.0,116.5" fill="none" stroke="#111827" stroke-width="1.8"/></svg><div style="font-size:11px;color:#69768a;margin-top:2px">— 검정: AI테크 동일가중 지수 · — 주황: 주도주 브레스(0~100) · 지수는 버티는데 주황이 꺾이면 <b>피크아웃</b></div></section><section style='margin:16px 0;background:#eef3f9;border:1px solid #dbe4ee;border-radius:14px;padding:14px 16px'><div style='font-size:14px;color:#0b1a2c'>📊 <b>성적표</b> — 어제(2026-12-28) 32콜 → 익일 평균 <b>+0.5%</b> · 승률 <b>50%</b> | 누적 승률 50% (n=928, 평균 +0.3%)</div><div style='margin-top:6px;font-size:13px;color:#59677a'>🔀 ↑승격 에스원, 대한항공, 우리엔터프라이즈, 한탑 · ↓이탈 16 · ＋신규 16</div></section><section style='margin:18px 0'><h2 style='padding:0 4px'>🔥 코스피 섹터 로테이션</h2><div style='display:flex;flex-wrap:wrap;gap:8px'><div style="flex:1 1 120px;min-width:120px;background:hsl(100, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>운송</span><b style='font-size:20px'>80</b><small style='opacity:.85'>mom +0.05</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(95, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>자동차</span><b style='font-size:20px'>76</b><small style='opacity:.85'>mom +0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(89, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>철강</span><b style='font-size:20px'>71</b><small style='opacity:.85'>mom +0.00</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(88, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>바이오</span><b style='font-size:20px'>70</b><small style='opacity:.85'>mom +0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(81, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>미디어</span><b style='font-size:20px'>65</b><small style='opacity:.85'>mom +0.02</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(80, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>화장품</span><b style='font-size:20px'>64</b><small style='opacity:.85'>mom -0.01</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(77, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>2차전지</span><b style='font-size:20px'>62</b><small style='opacity:.85'>mom +0.00</small></div><div style="flex:1 1 120px;min-width:120px;background:hsl(74, 58%, 42%);color:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px"><span style='font-size:12px'>은행</span><b style='font-size:20px'>59</b><small style='opacity:.85'>mom -0.04</small></div></div><p style='font-size:11px;color:#69768a;margin:8px 4px 0'>숫자=정규화 상대강도(RS, 높을수록 주도) · 🔥=과열(247일 97분위 초과)</p></section><div class="grid"><section><h2>코스피 관찰</h2><p style='font-size:12px;color:#7c8998;padding:0 8px'>조건 혼합·추세 훼손 7종목 제외</p>
     <article class="card">
       <div class="card-head">
         <div><b>01</b><h3>한진</h3><small>002320</small></div>
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>88.4</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-9.2%</strong></div>
-        <div><span>RSI 14</span><strong>47.8</strong><small>하락 중</small></div>
+        <div><span>Norm RS</span><strong>85.0</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-10.1%</strong></div>
+        <div><span>RSI 14</span><strong>45.7</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>94 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-1.3%</strong></div>
+        <div><span>거래량</span><strong>0.27×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 85.0로 높고, 최근 20거래일 최고 종가에서 10.1% 조정받았습니다. RSI는 45.7로 전일보다 2.1포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.3%, MA20 아래, MA60 대비 +3.8%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 94로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>02</b><h3>에스원</h3><small>012750</small></div>
+        <span class="badge positive">단기 반등 신호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>85.3</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-11.0%</strong></div>
+        <div><span>RSI 14</span><strong>42.1</strong><small>상승 전환</small></div>
+        <div><span>소르티노</span><strong>98 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>+0.5%</strong></div>
+        <div><span>거래량</span><strong>0.32×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 85.3로 높고, 최근 20거래일 최고 종가에서 11.0% 조정받았습니다. RSI는 42.1로 전일보다 1.9포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +0.5%, MA20 아래, MA60 대비 -0.1%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 98로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>03</b><h3>아모레퍼시픽홀딩스</h3><small>002790</small></div>
+        <span class="badge neutral">눌림 조건 양호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>75.0</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-8.9%</strong></div>
+        <div><span>RSI 14</span><strong>42.4</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>84 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-1.5%</strong></div>
+        <div><span>거래량</span><strong>0.17×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 75.0로 높고, 최근 20거래일 최고 종가에서 8.9% 조정받았습니다. RSI는 42.4로 전일보다 2.7포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.5%, MA20 아래, MA60 대비 +0.6%, 거래량은 20일 평균의 0.2배입니다. 소르티노 시장 백분위는 84로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>04</b><h3>SK</h3><small>034730</small></div>
+        <span class="badge watch">초기 반등 관찰</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>77.2</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-13.4%</strong></div>
+        <div><span>RSI 14</span><strong>47.7</strong><small>반등 시도</small></div>
+        <div><span>소르티노</span><strong>63 백분위</strong><small>보통</small></div>
+        <div><span>당일 종가</span><strong>+4.0%</strong></div>
+        <div><span>거래량</span><strong>0.31×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 77.2로 높고, 최근 20거래일 최고 종가에서 13.4% 조정받았습니다. RSI는 47.7로 전일보다 4.2포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +4.0%, MA20 아래, MA60 대비 +1.8%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 63로, 하락 변동성 대비 수익 효율은 시장 중간권입니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>05</b><h3>롯데웰푸드</h3><small>280360</small></div>
+        <span class="badge neutral">눌림 조건 양호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>80.0</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-12.2%</strong></div>
+        <div><span>RSI 14</span><strong>42.9</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>90 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-3.8%</strong></div>
+        <div><span>거래량</span><strong>0.55×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 80.0로 높고, 최근 20거래일 최고 종가에서 12.2% 조정받았습니다. RSI는 42.9로 전일보다 5.0포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -3.8%, MA20 아래, MA60 대비 +1.1%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 90로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>06</b><h3>대한항공</h3><small>003490</small></div>
+        <span class="badge watch">초기 반등 관찰</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>78.4</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-10.4%</strong></div>
+        <div><span>RSI 14</span><strong>44.5</strong><small>반등 시도</small></div>
+        <div><span>소르티노</span><strong>70 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>+1.0%</strong></div>
+        <div><span>거래량</span><strong>0.55×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 78.4로 높고, 최근 20거래일 최고 종가에서 10.4% 조정받았습니다. RSI는 44.5로 전일보다 2.4포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +1.0%, MA20 아래, MA60 대비 -0.9%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 70로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>07</b><h3>한익스프레스</h3><small>014130</small></div>
+        <span class="badge neutral">눌림 조건 양호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>72.4</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-8.0%</strong></div>
+        <div><span>RSI 14</span><strong>49.9</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>66 백분위</strong><small>보통</small></div>
+        <div><span>당일 종가</span><strong>-1.2%</strong></div>
+        <div><span>거래량</span><strong>0.23×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 72.4로 높고, 최근 20거래일 최고 종가에서 8.0% 조정받았습니다. RSI는 49.9로 전일보다 1.5포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.2%, MA20 아래, MA60 대비 +2.0%, 거래량은 20일 평균의 0.2배입니다. 소르티노 시장 백분위는 66로, 하락 변동성 대비 수익 효율은 시장 중간권입니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>08</b><h3>DB</h3><small>012030</small></div>
+        <span class="badge positive">단기 반등 신호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>92.7</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-11.0%</strong></div>
+        <div><span>RSI 14</span><strong>52.4</strong><small>반등 시도</small></div>
         <div><span>소르티노</span><strong>95 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-4.2%</strong></div>
+        <div><span>당일 종가</span><strong>+2.8%</strong></div>
+        <div><span>거래량</span><strong>0.36×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 92.7로 높고, 최근 20거래일 최고 종가에서 11.0% 조정받았습니다. RSI는 52.4로 전일보다 2.0포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +2.8%, MA20 위, MA60 대비 +4.6%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 95로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>09</b><h3>삼진제약</h3><small>005500</small></div>
+        <span class="badge neutral">눌림 조건 양호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>76.6</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-12.8%</strong></div>
+        <div><span>RSI 14</span><strong>48.5</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>76 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-1.2%</strong></div>
+        <div><span>거래량</span><strong>0.26×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 76.6로 높고, 최근 20거래일 최고 종가에서 12.8% 조정받았습니다. RSI는 48.5로 전일보다 1.9포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.2%, MA20 아래, MA60 대비 +0.7%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 76로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article></section><section><h2>코스닥 관찰</h2><p style='font-size:12px;color:#7c8998;padding:0 8px'>조건 혼합·추세 훼손 4종목 제외</p>
+    <article class="card">
+      <div class="card-head">
+        <div><b>01</b><h3>나이스디앤비</h3><small>130580</small></div>
+        <span class="badge neutral">눌림 조건 양호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>81.0</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-11.7%</strong></div>
+        <div><span>RSI 14</span><strong>42.4</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>92 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-6.9%</strong></div>
         <div><span>거래량</span><strong>0.38×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 88.4로 높고, 최근 20거래일 최고 종가에서 9.2% 조정받았습니다. RSI는 47.8로 전일보다 8.2포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -4.2%, MA20 아래, MA60 대비 +5.7%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 95로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 81.0로 높고, 최근 20거래일 최고 종가에서 11.7% 조정받았습니다. RSI는 42.4로 전일보다 14.1포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -6.9%, MA20 아래, MA60 대비 +2.0%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 92로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
-        <div><b>02</b><h3>HMM</h3><small>011200 · 🚀강세지속</small></div>
+        <div><b>02</b><h3>그래디언트</h3><small>035080</small></div>
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>85.2</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-4.8%</strong></div>
-        <div><span>RSI 14</span><strong>53.5</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>91 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-1.3%</strong></div>
-        <div><span>거래량</span><strong>0.42×</strong></div>
+        <div><span>Norm RS</span><strong>75.0</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-9.0%</strong></div>
+        <div><span>RSI 14</span><strong>46.1</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>94 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-2.9%</strong></div>
+        <div><span>거래량</span><strong>0.35×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 85.2로 높고, 최근 20거래일 최고 종가에서 4.8% 조정받았습니다. RSI는 53.5로 전일보다 2.6포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.3%, MA20 위, MA60 대비 +4.2%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 91로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 75.0로 높고, 최근 20거래일 최고 종가에서 9.0% 조정받았습니다. RSI는 46.1로 전일보다 5.5포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -2.9%, MA20 아래, MA60 대비 +2.9%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 94로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
-        <div><b>03</b><h3>GS건설</h3><small>006360</small></div>
+        <div><b>03</b><h3>디지털대성</h3><small>068930</small></div>
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>78.3</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-7.4%</strong></div>
-        <div><span>RSI 14</span><strong>49.2</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>77 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-7.1%</strong></div>
-        <div><span>거래량</span><strong>0.81×</strong></div>
+        <div><span>Norm RS</span><strong>77.7</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-8.8%</strong></div>
+        <div><span>RSI 14</span><strong>44.1</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>92 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-0.9%</strong></div>
+        <div><span>거래량</span><strong>0.64×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 78.3로 높고, 최근 20거래일 최고 종가에서 7.4% 조정받았습니다. RSI는 49.2로 전일보다 9.9포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -7.1%, MA20 아래, MA60 대비 +1.5%, 거래량은 20일 평균의 0.8배입니다. 소르티노 시장 백분위는 77로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 77.7로 높고, 최근 20거래일 최고 종가에서 8.8% 조정받았습니다. RSI는 44.1로 전일보다 1.7포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.9%, MA20 아래, MA60 대비 +1.0%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 92로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
-        <div><b>04</b><h3>에스원</h3><small>012750</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
+        <div><b>04</b><h3>펌텍코리아</h3><small>251970</small></div>
+        <span class="badge watch">초기 반등 관찰</span>
       </div>
       <div class="metrics">
         <div><span>Norm RS</span><strong>87.0</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-11.4%</strong></div>
-        <div><span>RSI 14</span><strong>40.2</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>98 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-0.6%</strong></div>
-        <div><span>거래량</span><strong>0.74×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 87.0로 높고, 최근 20거래일 최고 종가에서 11.4% 조정받았습니다. RSI는 40.2로 전일보다 1.5포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.6%, MA20 아래, MA60 대비 -0.3%, 거래량은 20일 평균의 0.7배입니다. 소르티노 시장 백분위는 98로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>05</b><h3>아모레퍼시픽홀딩스</h3><small>002790</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>79.0</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-8.2%</strong></div>
-        <div><span>RSI 14</span><strong>44.1</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>87 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-1.4%</strong></div>
-        <div><span>거래량</span><strong>0.42×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 79.0로 높고, 최근 20거래일 최고 종가에서 8.2% 조정받았습니다. RSI는 44.1로 전일보다 2.7포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.4%, MA20 아래, MA60 대비 +1.4%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 87로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>06</b><h3>삼진제약</h3><small>005500</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>81.1</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-11.7%</strong></div>
-        <div><span>RSI 14</span><strong>50.4</strong><small>보합</small></div>
-        <div><span>소르티노</span><strong>79 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-0.2%</strong></div>
-        <div><span>거래량</span><strong>0.36×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 81.1로 높고, 최근 20거래일 최고 종가에서 11.7% 조정받았습니다. RSI는 50.4로 전일보다 0.4포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.2%, MA20 아래, MA60 대비 +2.0%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 79로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>07</b><h3>대한항공</h3><small>003490</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>80.6</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-10.7%</strong></div>
-        <div><span>RSI 14</span><strong>43.2</strong><small>보합</small></div>
-        <div><span>소르티노</span><strong>70 백분위</strong><small>보통</small></div>
-        <div><span>당일 종가</span><strong>-0.5%</strong></div>
-        <div><span>거래량</span><strong>0.84×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 80.6로 높고, 최근 20거래일 최고 종가에서 10.7% 조정받았습니다. RSI는 43.2로 전일보다 0.9포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.5%, MA20 아래, MA60 대비 -1.4%, 거래량은 20일 평균의 0.8배입니다. 소르티노 시장 백분위는 70로, 하락 변동성 대비 수익 효율은 시장 중간권입니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>08</b><h3>잇츠한불</h3><small>226320</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>81.3</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-5.2%</strong></div>
-        <div><span>RSI 14</span><strong>49.8</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>83 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-1.8%</strong></div>
-        <div><span>거래량</span><strong>0.60×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 81.3로 높고, 최근 20거래일 최고 종가에서 5.2% 조정받았습니다. RSI는 49.8로 전일보다 4.3포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.8%, MA20 아래, MA60 대비 +2.9%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 83로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>09</b><h3>롯데웰푸드</h3><small>280360</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>87.2</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-8.3%</strong></div>
-        <div><span>RSI 14</span><strong>48.4</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>93 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-2.9%</strong></div>
-        <div><span>거래량</span><strong>0.54×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 87.2로 높고, 최근 20거래일 최고 종가에서 8.3% 조정받았습니다. RSI는 48.4로 전일보다 4.5포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -2.9%, MA20 아래, MA60 대비 +5.7%, 거래량은 20일 평균의 0.5배입니다. 소르티노 시장 백분위는 93로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>10</b><h3>롯데에너지머티리얼즈</h3><small>020150</small></div>
-        <span class="badge positive">단기 반등 신호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>85.9</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-9.0%</strong></div>
-        <div><span>RSI 14</span><strong>51.2</strong><small>상승 전환</small></div>
-        <div><span>소르티노</span><strong>84 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>+2.1%</strong></div>
-        <div><span>거래량</span><strong>0.64×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 85.9로 높고, 최근 20거래일 최고 종가에서 9.0% 조정받았습니다. RSI는 51.2로 전일보다 2.3포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +2.1%, MA20 아래, MA60 대비 +1.4%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 84로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>11</b><h3>SK바이오팜</h3><small>326030</small></div>
-        <span class="badge watch">초기 반등 관찰</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>76.7</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-10.4%</strong></div>
-        <div><span>RSI 14</span><strong>48.7</strong><small>반등 시도</small></div>
-        <div><span>소르티노</span><strong>75 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>+1.9%</strong></div>
-        <div><span>거래량</span><strong>0.85×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 76.7로 높고, 최근 20거래일 최고 종가에서 10.4% 조정받았습니다. RSI는 48.7로 전일보다 4.2포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +1.9%, MA20 아래, MA60 대비 +4.2%, 거래량은 20일 평균의 0.8배입니다. 소르티노 시장 백분위는 75로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>12</b><h3>한미약품</h3><small>128940</small></div>
-        <span class="badge watch">초기 반등 관찰</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>74.3</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-10.0%</strong></div>
-        <div><span>RSI 14</span><strong>45.3</strong><small>반등 시도</small></div>
-        <div><span>소르티노</span><strong>66 백분위</strong><small>보통</small></div>
-        <div><span>당일 종가</span><strong>+0.5%</strong></div>
-        <div><span>거래량</span><strong>0.49×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 74.3로 높고, 최근 20거래일 최고 종가에서 10.0% 조정받았습니다. RSI는 45.3로 전일보다 0.8포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +0.5%, MA20 아래, MA60 대비 -0.3%, 거래량은 20일 평균의 0.5배입니다. 소르티노 시장 백분위는 66로, 하락 변동성 대비 수익 효율은 시장 중간권입니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>13</b><h3>이수스페셜티케미컬</h3><small>457190</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>86.8</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-9.2%</strong></div>
-        <div><span>RSI 14</span><strong>49.8</strong><small>보합</small></div>
-        <div><span>소르티노</span><strong>92 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-0.8%</strong></div>
-        <div><span>거래량</span><strong>0.46×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 86.8로 높고, 최근 20거래일 최고 종가에서 9.2% 조정받았습니다. RSI는 49.8로 전일보다 0.8포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.8%, MA20 아래, MA60 대비 +5.2%, 거래량은 20일 평균의 0.5배입니다. 소르티노 시장 백분위는 92로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article></section><section><h2>코스닥 관찰</h2><p style='font-size:12px;color:#7c8998;padding:0 8px'>조건 혼합·추세 훼손 6종목 제외</p>
-    <article class="card">
-      <div class="card-head">
-        <div><b>01</b><h3>펌텍코리아</h3><small>251970</small></div>
-        <span class="badge positive">단기 반등 신호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>89.0</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-10.4%</strong></div>
-        <div><span>RSI 14</span><strong>44.3</strong><small>반등 시도</small></div>
+        <div><span>고점 대비 눌림</span><strong>-8.4%</strong></div>
+        <div><span>RSI 14</span><strong>45.5</strong><small>반등 시도</small></div>
         <div><span>소르티노</span><strong>97 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>+1.5%</strong></div>
-        <div><span>거래량</span><strong>1.22×</strong></div>
+        <div><span>당일 종가</span><strong>+1.3%</strong></div>
+        <div><span>거래량</span><strong>0.41×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 89.0로 높고, 최근 20거래일 최고 종가에서 10.4% 조정받았습니다. RSI는 44.3로 전일보다 2.8포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +1.5%, MA20 아래, MA60 대비 +0.3%, 거래량은 20일 평균의 1.2배입니다. 소르티노 시장 백분위는 97로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 87.0로 높고, 최근 20거래일 최고 종가에서 8.4% 조정받았습니다. RSI는 45.5로 전일보다 2.5포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +1.3%, MA20 아래, MA60 대비 +0.3%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 97로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
-        <div><b>02</b><h3>디지털대성</h3><small>068930</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>83.4</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-7.0%</strong></div>
-        <div><span>RSI 14</span><strong>47.6</strong><small>보합</small></div>
-        <div><span>소르티노</span><strong>94 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-0.2%</strong></div>
-        <div><span>거래량</span><strong>0.57×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 83.4로 높고, 최근 20거래일 최고 종가에서 7.0% 조정받았습니다. RSI는 47.6로 전일보다 0.4포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.2%, MA20 아래, MA60 대비 +3.0%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 94로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>03</b><h3>스튜디오삼익</h3><small>415380</small></div>
+        <div><b>05</b><h3>페니트리움바이오</h3><small>187660</small></div>
         <span class="badge positive">단기 반등 신호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>72.3</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-8.2%</strong></div>
-        <div><span>RSI 14</span><strong>50.5</strong><small>반등 시도</small></div>
-        <div><span>소르티노</span><strong>73 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>+0.5%</strong></div>
-        <div><span>거래량</span><strong>1.58×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 72.3로 높고, 최근 20거래일 최고 종가에서 8.2% 조정받았습니다. RSI는 50.5로 전일보다 0.8포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +0.5%, MA20 아래, MA60 대비 +3.0%, 거래량은 20일 평균의 1.6배입니다. 소르티노 시장 백분위는 73로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>04</b><h3>한탑</h3><small>002680</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>77.5</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-9.5%</strong></div>
-        <div><span>RSI 14</span><strong>50.0</strong><small>하락 중</small></div>
+        <div><span>Norm RS</span><strong>75.2</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-13.1%</strong></div>
+        <div><span>RSI 14</span><strong>48.2</strong><small>상승 전환</small></div>
         <div><span>소르티노</span><strong>84 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-4.3%</strong></div>
-        <div><span>거래량</span><strong>0.26×</strong></div>
+        <div><span>당일 종가</span><strong>+5.2%</strong></div>
+        <div><span>거래량</span><strong>0.59×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 77.5로 높고, 최근 20거래일 최고 종가에서 9.5% 조정받았습니다. RSI는 50.0로 전일보다 6.2포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -4.3%, MA20 아래, MA60 대비 -0.3%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 84로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 75.2로 높고, 최근 20거래일 최고 종가에서 13.1% 조정받았습니다. RSI는 48.2로 전일보다 5.3포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +5.2%, MA20 아래, MA60 대비 +1.5%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 84로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
-        <div><b>05</b><h3>피아이이</h3><small>452450</small></div>
+        <div><b>06</b><h3>우리엔터프라이즈</h3><small>037400</small></div>
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>79.8</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-11.5%</strong></div>
-        <div><span>RSI 14</span><strong>50.0</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>72 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-3.1%</strong></div>
-        <div><span>거래량</span><strong>0.56×</strong></div>
+        <div><span>Norm RS</span><strong>66.4</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-9.7%</strong></div>
+        <div><span>RSI 14</span><strong>41.5</strong><small>보합</small></div>
+        <div><span>소르티노</span><strong>89 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-0.1%</strong></div>
+        <div><span>거래량</span><strong>0.17×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 79.8로 높고, 최근 20거래일 최고 종가에서 11.5% 조정받았습니다. RSI는 50.0로 전일보다 3.8포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -3.1%, MA20 아래, MA60 대비 +4.2%, 거래량은 20일 평균의 0.6배입니다. 소르티노 시장 백분위는 72로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 66.4로 높고, 최근 20거래일 최고 종가에서 9.7% 조정받았습니다. RSI는 41.5로 전일보다 0.2포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.1%, MA20 아래, MA60 대비 +0.2%, 거래량은 20일 평균의 0.2배입니다. 소르티노 시장 백분위는 89로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
-        <div><b>06</b><h3>대원미디어</h3><small>048910</small></div>
+        <div><b>07</b><h3>에스엠</h3><small>041510</small></div>
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>84.6</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-6.7%</strong></div>
-        <div><span>RSI 14</span><strong>49.6</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>91 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-1.8%</strong></div>
-        <div><span>거래량</span><strong>3.18×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 84.6로 높고, 최근 20거래일 최고 종가에서 6.7% 조정받았습니다. RSI는 49.6로 전일보다 2.6포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.8%, MA20 아래, MA60 대비 +0.7%, 거래량은 20일 평균의 3.2배입니다. 소르티노 시장 백분위는 91로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>07</b><h3>티엘비</h3><small>356860</small></div>
-        <span class="badge neutral">눌림 조건 양호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>81.3</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-11.9%</strong></div>
-        <div><span>RSI 14</span><strong>48.5</strong><small>하락 중</small></div>
+        <div><span>Norm RS</span><strong>72.9</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-8.9%</strong></div>
+        <div><span>RSI 14</span><strong>50.0</strong><small>보합</small></div>
         <div><span>소르티노</span><strong>83 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-6.0%</strong></div>
-        <div><span>거래량</span><strong>0.44×</strong></div>
+        <div><span>당일 종가</span><strong>-0.1%</strong></div>
+        <div><span>거래량</span><strong>0.22×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 81.3로 높고, 최근 20거래일 최고 종가에서 11.9% 조정받았습니다. RSI는 48.5로 전일보다 4.8포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -6.0%, MA20 아래, MA60 대비 +1.2%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 83로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 72.9로 높고, 최근 20거래일 최고 종가에서 8.9% 조정받았습니다. RSI는 50.0로 전일보다 0.2포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.1%, MA20 아래, MA60 대비 +4.5%, 거래량은 20일 평균의 0.2배입니다. 소르티노 시장 백분위는 83로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
@@ -312,44 +252,74 @@
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>81.8</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-8.4%</strong></div>
-        <div><span>RSI 14</span><strong>46.6</strong><small>하락 중</small></div>
-        <div><span>소르티노</span><strong>85 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-2.7%</strong></div>
-        <div><span>거래량</span><strong>0.49×</strong></div>
+        <div><span>Norm RS</span><strong>77.7</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-9.0%</strong></div>
+        <div><span>RSI 14</span><strong>45.5</strong><small>하락 중</small></div>
+        <div><span>소르티노</span><strong>83 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-1.0%</strong></div>
+        <div><span>거래량</span><strong>0.19×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 81.8로 높고, 최근 20거래일 최고 종가에서 8.4% 조정받았습니다. RSI는 46.6로 전일보다 4.8포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -2.7%, MA20 아래, MA60 대비 +2.7%, 거래량은 20일 평균의 0.5배입니다. 소르티노 시장 백분위는 85로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 77.7로 높고, 최근 20거래일 최고 종가에서 9.0% 조정받았습니다. RSI는 45.5로 전일보다 1.6포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -1.0%, MA20 아래, MA60 대비 +1.9%, 거래량은 20일 평균의 0.2배입니다. 소르티노 시장 백분위는 83로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
     </article>
     <article class="card">
       <div class="card-head">
         <div><b>09</b><h3>인티큐브</h3><small>070590</small></div>
-        <span class="badge positive">단기 반등 신호</span>
-      </div>
-      <div class="metrics">
-        <div><span>Norm RS</span><strong>91.1</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-6.3%</strong></div>
-        <div><span>RSI 14</span><strong>49.8</strong><small>반등 시도</small></div>
-        <div><span>소르티노</span><strong>96 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>+3.6%</strong></div>
-        <div><span>거래량</span><strong>1.72×</strong></div>
-      </div>
-      <p>시장 대비 상대강도는 91.1로 높고, 최근 20거래일 최고 종가에서 6.3% 조정받았습니다. RSI는 49.8로 전일보다 4.7포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +3.6%, MA20 아래, MA60 대비 +4.7%, 거래량은 20일 평균의 1.7배입니다. 소르티노 시장 백분위는 96로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
-    </article>
-    <article class="card">
-      <div class="card-head">
-        <div><b>10</b><h3>홈캐스트</h3><small>064240</small></div>
         <span class="badge neutral">눌림 조건 양호</span>
       </div>
       <div class="metrics">
-        <div><span>Norm RS</span><strong>71.6</strong></div>
-        <div><span>고점 대비 눌림</span><strong>-12.2%</strong></div>
-        <div><span>RSI 14</span><strong>45.5</strong><small>보합</small></div>
-        <div><span>소르티노</span><strong>76 백분위</strong><small>양호</small></div>
-        <div><span>당일 종가</span><strong>-0.3%</strong></div>
-        <div><span>거래량</span><strong>0.38×</strong></div>
+        <div><span>Norm RS</span><strong>84.7</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-10.8%</strong></div>
+        <div><span>RSI 14</span><strong>43.6</strong><small>보합</small></div>
+        <div><span>소르티노</span><strong>94 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>-0.8%</strong></div>
+        <div><span>거래량</span><strong>0.17×</strong></div>
       </div>
-      <p>시장 대비 상대강도는 71.6로 높고, 최근 20거래일 최고 종가에서 12.2% 조정받았습니다. RSI는 45.5로 전일보다 0.5포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.3%, MA20 아래, MA60 대비 +0.9%, 거래량은 20일 평균의 0.4배입니다. 소르티노 시장 백분위는 76로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+      <p>시장 대비 상대강도는 84.7로 높고, 최근 20거래일 최고 종가에서 10.8% 조정받았습니다. RSI는 43.6로 전일보다 0.9포인트 내려 아직 하락 압력이 남아 있습니다. 당일 등락률은 -0.8%, MA20 아래, MA60 대비 -0.5%, 거래량은 20일 평균의 0.2배입니다. 소르티노 시장 백분위는 94로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>10</b><h3>한탑</h3><small>002680</small></div>
+        <span class="badge watch">초기 반등 관찰</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>74.9</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-8.9%</strong></div>
+        <div><span>RSI 14</span><strong>50.9</strong><small>상승 전환</small></div>
+        <div><span>소르티노</span><strong>80 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>+1.0%</strong></div>
+        <div><span>거래량</span><strong>0.07×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 74.9로 높고, 최근 20거래일 최고 종가에서 8.9% 조정받았습니다. RSI는 50.9로 전일보다 1.3포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +1.0%, MA20 아래, MA60 대비 +0.6%, 거래량은 20일 평균의 0.1배입니다. 소르티노 시장 백분위는 80로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>11</b><h3>피아이이</h3><small>452450</small></div>
+        <span class="badge positive">단기 반등 신호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>78.2</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-10.4%</strong></div>
+        <div><span>RSI 14</span><strong>51.4</strong><small>반등 시도</small></div>
+        <div><span>소르티노</span><strong>75 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>+3.6%</strong></div>
+        <div><span>거래량</span><strong>0.34×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 78.2로 높고, 최근 20거래일 최고 종가에서 10.4% 조정받았습니다. RSI는 51.4로 전일보다 3.8포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +3.6%, MA20 아래, MA60 대비 +5.6%, 거래량은 20일 평균의 0.3배입니다. 소르티노 시장 백분위는 75로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 핵심 위치 조건은 비교적 균형적이지만 실제 반등 지속 여부는 다음 거래일 확인이 필요합니다.</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <div><b>12</b><h3>대원미디어</h3><small>048910</small></div>
+        <span class="badge positive">단기 반등 신호</span>
+      </div>
+      <div class="metrics">
+        <div><span>Norm RS</span><strong>79.3</strong></div>
+        <div><span>고점 대비 눌림</span><strong>-8.4%</strong></div>
+        <div><span>RSI 14</span><strong>47.6</strong><small>반등 시도</small></div>
+        <div><span>소르티노</span><strong>89 백분위</strong><small>양호</small></div>
+        <div><span>당일 종가</span><strong>+1.3%</strong></div>
+        <div><span>거래량</span><strong>0.51×</strong></div>
+      </div>
+      <p>시장 대비 상대강도는 79.3로 높고, 최근 20거래일 최고 종가에서 8.4% 조정받았습니다. RSI는 47.6로 전일보다 1.8포인트 올라 단기 모멘텀이 회복되는 모습입니다. 당일 등락률은 +1.3%, MA20 아래, MA60 대비 -1.2%, 거래량은 20일 평균의 0.5배입니다. 소르티노 시장 백분위는 89로, 하락 변동성 대비 수익 흐름이 상대적으로 양호합니다. 주의: 현재가가 MA60 아래라 추세 회복 확인이 필요합니다.</p>
     </article></section></div></main>
 <footer>가격 데이터 기반 조건 검색이며 투자 권유가 아닙니다. 소르티노는 보조지표로 종합점수에 가중하지 않습니다.</footer>
 </body></html>
